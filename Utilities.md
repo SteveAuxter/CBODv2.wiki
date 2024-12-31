@@ -4,7 +4,7 @@ This page is loosely called Status as it merely identifies whether or not the da
 
 **Gather Data**
 
-STEP (1): use the specified GAM command to gather your device data and store it as a CSV file.
+STEP (1): use the specified GAM command to gather your device data and store it as a CSV file.`<br>`
 STEP (2): upload the CSV file generated from the previous step to create the SQLite database.
 
 **Manage Data**
