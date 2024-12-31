@@ -10,7 +10,7 @@ STEP (2): upload the CSV file generated from the previous step to create the SQL
 
 **Manage Data**
 
-Provides basic database operations to include emptying the database, backup and restore capabilities.
+Provides basic database operations to include emptying the database, backup and restore capabilities. These utilities are provided as a courtesy, they are not critical to the usage of CBODv2. This section is subject to change.
 
 **Help**
 
