@@ -18,6 +18,10 @@ Identify all possible Models (GAM:model) in the organization and display those t
 
 Identify each unique Location (GAM:annotatedLocation) across all devices and displays tally of devices per Location. This is a custom field and not everyone utilizes Location.
 
+**AUE Dates**
+
+Identify all AUE Dates associated with possible Models (GAM:model) in the organization and display those total counts.
+
 **Screenshots**
 
 [[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-counts-osver-php-230113.png|OS Versions]]
