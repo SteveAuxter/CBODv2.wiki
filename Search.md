@@ -2,9 +2,14 @@
 
 The Find & Sort option only searches the local database. It is intended to find your device(s) as fast as possible. Specifically, Find & Sort will return results based on full/partial Asset ID (GAM:annotatedAssetId), full/partial Serial Number (GAM:serialNumber), or anything in the Notes (GAM:notes) fields. The search box queries across all of these fields simultaneously.
 
-There is a radio button selection for changing the preferred sorting method, and this will always default to Asset ID.
+There is a radio button selection for changing the preferred sorting method from Asset ID, to Serial Number, or to the Notes field. The default is always Asset ID.
 
-If you want to show the entire database of devices, leave the search box empty and click the Search button. You may notice that the Asset ID, Serial #, and Device ID fields are hyperlinked for each individual device. Clicking these will lead to other pages or sites. More specifically:
+If you want to show the entire database of devices, leave the search box empty and click the Search button. Wildcard searches are also available. You can use the percent (%) to represent zero, one, or multiple characters. You can use the underscore (_) to represent exactly one character.
+
+* Searching for D%G would return results like DOG, DIG, DUG, DING, DANG, DEBUG, DURING, DINING ... anything that begins with D and ends with G, including multiple characters in between.
+* Searching for D_G would only return results like DOG, DIG, DUG ... anything that begins with D and ends with G, but only a single character between them.
+
+You may notice that the Asset ID, Serial Number, and Device ID fields are hyperlinked for each individual device. Clicking these will lead to other pages or sites. More specifically:
 
 * Clicking the hyperlinked Asset ID will lead you to Asset ID > Device Info in your local CBOD installation
 * Clicking the hyperlinked Serial # will lead you to Serial Number > Device Info in your local CBOD installation
