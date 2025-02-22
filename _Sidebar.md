@@ -5,7 +5,7 @@ Menu Options
 * [Menu: Asset ID](Asset-ID)
 * [Menu: Serial Number](Serial-Number)
 * [Menu: Counts](Counts)
-* [Menu: Bulk Operations](Bulk-Ops)
+* [Menu: Bulk Operations](Bulk-Operations)
 * [Menu: DataTables](DataTables)
 * [Menu: Utilities](Utilities)
 * [Menu: Experimental](Experimental)
