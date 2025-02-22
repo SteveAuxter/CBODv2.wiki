@@ -7,4 +7,8 @@ The worst thing that might happen is you attempt to run a tool and no data is re
 
 **Battery Info**
 
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBODv2-battery-info-250222.png|alt=Battery Info]]
+
 **Storage Info**
+
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBODv2-storage-info-250222.png|alt=Storage Info]]
