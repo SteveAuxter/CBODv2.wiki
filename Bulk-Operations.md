@@ -11,11 +11,15 @@ Select the data type you are entering or pasting into the text box: Device ID, S
 Enter or paste that relevant data into the text box, then click Generate Commands.
 Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt.
 
+https://github.com/taers232c/GAMADV-XTD3/wiki/ChromeOS-Devices#send-remote-commands-to-chromeos-devices
+
 **Remote Powerwash**
 
 Select the data type you are entering or pasting into the text box: Device ID, Serial Number, or Asset ID.
 Enter or paste that relevant data into the text box, then click Generate Commands.
 Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt.
+
+https://github.com/taers232c/GAMADV-XTD3/wiki/ChromeOS-Devices#send-remote-commands-to-chromeos-devices
 
 **Clear Custom Fields**
 
