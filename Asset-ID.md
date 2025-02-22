@@ -22,4 +22,4 @@ The Help sub-menu contains basic help information and also links back to this wi
 
 **Screenshots**
 
-[[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-assetid-main-php-230112.png|Asset ID results]]
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBODv2-assetid-main-250222.png|Asset ID results]]
