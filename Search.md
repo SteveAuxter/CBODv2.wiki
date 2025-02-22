@@ -23,4 +23,4 @@ The Help sub-menu contains basic help information and also links back to this wi
 
 **Screenshots**
 
-[[https://github.com/SteveAuxter/CBODimages/blob/main/CBODv2-search-main-220222.png|alt=Search results]]
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBODv2-search-main-250222.png|alt=Search results]]
