@@ -23,10 +23,12 @@ https://github.com/taers232c/GAMADV-XTD3/wiki/ChromeOS-Devices#send-remote-comma
 
 **Clear Custom Fields**
 
-Select the data type you are entering or pasting into the text box: Device ID, Serial Number, or Asset ID.
-Enter or paste that relevant data into the text box, then click Generate Commands.
-Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt.
+Select the data type you are entering or pasting into the text box: Device ID, Serial Number, or Asset ID. <br>
+Enter or paste that relevant data into the text box, then click Generate Commands. <br>
+Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt. <br>
 
 **Move Org Unit**
 
 Placeholder.
+
+https://github.com/taers232c/GAMADV-XTD3/wiki/ChromeOS-Devices#manage-chromeos-devices
