@@ -6,4 +6,4 @@ Simply stated, this utility is intended to gather all relevant information about
 
 Without a doubt, everything in this project starts with GAMADV-XTD3. It cannot be stressed enough that without the efforts behind GAMADV-XTD3, this project would not exist.
 
-Special thanks to all my colleagues and co-workers at the [School District of the Chathams](www.chatham-nj.org) who have contributed to the advancement of this project.
+Special thanks to all my colleagues and co-workers at the [School District of the Chathams](https://www.chatham-nj.org) who have contributed to the advancement of this project.
