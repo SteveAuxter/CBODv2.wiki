@@ -21,6 +21,10 @@ Just to the left of Toggle Columns are 5 options for exporting your filtered dat
 
 Toggling column visibility has direct impact of these 5 export options. Whatever columns are visible are the columns that are exported. Also know that regardless of how many entries are showing, these 5 export options will gather all filtered entries. For example, if the processing message in the lower left displays "Showing 1 to 25 of 100 entries" your export or print will automatically include all 100 entries - not just the 25 that are shown.
 
+**Search Builder**
+
+All the features of the Full List (see above) plus custom search capabilities. Click the Add Condition button to begin building custom searches and watch the results filter in real time.
+
 **Help**
 
 **Screenshots**
