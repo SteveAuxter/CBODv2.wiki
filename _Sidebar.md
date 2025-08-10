@@ -1,4 +1,5 @@
-* [Home](home)
+* [Home](Home)
+* [Getting Started](Getting-Started)
 
 Menu Options
 * [Menu: Search](Search)
