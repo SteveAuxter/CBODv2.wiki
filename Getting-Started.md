@@ -4,7 +4,7 @@
 * GAM7 installed on that same webserver
 * The files from this repository
 
-# An Example
+# Basic Example
 
 Let's assume you have the necessary requirements for this project. Once the files are downloaded and stored in a folder accessible on your webserver, all you need to do is edit the variables.php file.
 
