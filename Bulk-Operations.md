@@ -10,14 +10,14 @@ A code box will appear with the commands you can easily copy and paste. Please b
 Select the data type you are entering or pasting into the text box: Device ID, Serial Number, or Asset ID. <br>
 Enter or paste that relevant data into the text box, then click Generate Commands. <br>
 Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt. <br>
-https://github.com/taers232c/GAMADV-XTD3/wiki/ChromeOS-Devices#send-remote-commands-to-chromeos-devices <br>
+https://github.com/GAM-team/GAM/wiki/ChromeOS-Devices#send-remote-commands-to-chromeos-devices <br>
 
 **Remote Powerwash**
 
 Select the data type you are entering or pasting into the text box: Device ID, Serial Number, or Asset ID. <br>
 Enter or paste that relevant data into the text box, then click Generate Commands. <br>
 Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt. <br>
-https://github.com/taers232c/GAMADV-XTD3/wiki/ChromeOS-Devices#send-remote-commands-to-chromeos-devices <br>
+https://github.com/GAM-team/GAM/wiki/ChromeOS-Devices#send-remote-commands-to-chromeos-devices <br>
 
 **Clear Custom Fields**
 
@@ -32,4 +32,4 @@ Select the data type you are entering or pasting into the text box: Device ID, S
 Enter or paste that relevant data into the text box, then click Generate Commands. <br>
 Choose the new Org Unit where you'd like the devices to move to from the dropdown listing. <br>
 Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt. <br>
-https://github.com/taers232c/GAMADV-XTD3/wiki/ChromeOS-Devices#manage-chromeos-devices <br>
+https://github.com/GAM-team/GAM/wiki/ChromeOS-Devices#manage-chromeos-devices <br>
