@@ -12,3 +12,7 @@ The worst thing that might happen is you attempt to run a tool and no data is re
 **Storage Info**
 
 [[https://github.com/SteveAuxter/CBODimages/blob/main/CBODv2-storage-info-250222.png|alt=Storage Info]]
+
+**User Device History**
+
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBODv2-user-device-history-250810.png|alt=User Device History]]
