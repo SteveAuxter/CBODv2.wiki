@@ -16,6 +16,10 @@ The Remote Powerwash sub-menu uses Advanced GAM to issue the "powerwash" command
 
 The Disable/Enable sub-menu uses Advanced GAM to issue the "disable" or "reenable" command to a device based on the Serial Number provided and if existing device status is ACTIVE or DISABLED, respectively. The utility will query the local database first and then proceed with the command, assuming it finds a match. This utility will also update the device status in the local database so that it matches the current Google device status.
 
+**Telemetry Data**
+
+The Telemetry Data sub-menu will search for a device based on Serial Number and then display all the telemetry data (unformatted) about that device. This includes Info and Status Reports on items like battery, cpu, memory, networking and storage.
+
 **Help**
 
 The Help sub-menu contains basic help information and also links back to this wiki page.
