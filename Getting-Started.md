@@ -14,3 +14,5 @@ Let's assume you have the necessary requirements for this project. Once the file
   * $GAMpath = "C:\GAMADV\gam.exe"; Windows example
 
 * Uncomment the appropriate _date_default_timezone_set_ from the list given at the end of the file. Uncomment means remove the leading slashes from the particular line you need. If your timezone exists outside the US, there is a text file named **timezones.txt** that you can use to find the correct choice.
+
+Now, load your website and you will probably see an error message indicating the database doesn't exist and "Please go Utilities > Gather Data to upload your CSV and create the database." Follow those instructions to use GAM to export your Chromebook data from Google and then import into the local database. Once that is completed, you can use all the functionality of CBODv2.
