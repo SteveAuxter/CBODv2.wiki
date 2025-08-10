@@ -4,6 +4,10 @@ The Asset ID (GAM:annotatedAssetId) option searches the local database first, an
 
 The data that is gathered from Google Workspace includes data NOT found in the local database, such as: Last Sync, Last Enrollment Time, and Recent User List.
 
+Command #1: `gam print cros fields annotatedAssetId,annotatedLocation,annotatedUser,bootMode,deviceLicenseType,firmwareVersion,firstEnrollmentTime,lastEnrollmentTime,lastKnownNetwork,lastSync,macAddress,model,notes,orgUnitPath,osVersion,platformVersion,serialNumber,status query asset_id:<Asset_ID_here>`
+
+Command #2: `gam print crosactivity query asset_id:<Asset_ID_here> users`
+
 **Clear Profiles**
 
 The Clear Profiles sub-menu uses Advanced GAM to issue the "wipe_users" command to a device based on the Asset ID provided. The utility will query the local database first and then proceed with the command, assuming it finds a match. 
