@@ -26,10 +26,17 @@ Enter or paste that relevant data into the text box, then click Generate Command
 Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt. <br>
 The Custom Fields are User, Notes, Asset ID, and Location. <br>
 
+**Update Location**
+
+Select the data type you are entering or pasting into the text box: Device ID, Serial Number, or Asset ID. <br>
+Enter or paste that relevant data into the text box. <br>
+Enter a new custom Location, then click Generate Commands.<br>
+Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt. <br>
+
 **Move Org Unit**
 
 Select the data type you are entering or pasting into the text box: Device ID, Serial Number, or Asset ID. <br>
-Enter or paste that relevant data into the text box, then click Generate Commands. <br>
-Choose the new Org Unit where you'd like the devices to move to from the dropdown listing. <br>
+Enter or paste that relevant data into the text box. <br>
+Choose the new Org Unit where you'd like the devices to move to from the dropdown listing, then click Generate Commands. <br>
 Use the Select All button that appears to copy all the commands, then paste them into your GAM command prompt. <br>
 https://github.com/GAM-team/GAM/wiki/ChromeOS-Devices#manage-chromeos-devices <br>
