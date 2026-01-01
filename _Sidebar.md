@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
+* [Release Notes](Release-Notes)
 
 Menu Options
 * [Menu: Search](Search)
